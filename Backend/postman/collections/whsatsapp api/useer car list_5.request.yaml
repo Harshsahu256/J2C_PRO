@@ -1,0 +1,169 @@
+$kind: http-request
+description: ""
+url: http://localhost:3010/api/v1/user/sell-car
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: sellerName
+      value: Rahul Sharma
+      description: ""
+      disabled: false
+    - type: text
+      key: sellerMobile
+      value: "7024522256"
+      description: ""
+      disabled: false
+    - type: text
+      key: sellerEmail
+      value: rahul@gmail.com
+      description: ""
+      disabled: false
+    - type: text
+      key: state
+      value: 6998052cdbc617488fed439c
+      description: ""
+      disabled: false
+    - type: text
+      key: city
+      value: 699806e0dbc617488fed4400
+      description: ""
+      disabled: false
+    - type: text
+      key: address
+      value: MP Nagar, Bhopal
+      description: ""
+      disabled: false
+    - type: text
+      key: make
+      value: Hyundai
+      description: ""
+      disabled: false
+    - type: text
+      key: variant
+      value: Sportz
+      description: ""
+      disabled: false
+    - type: text
+      key: year
+      value: "2020"
+      description: ""
+      disabled: false
+    - type: text
+      key: kmDriven
+      value: "45000"
+      description: ""
+      disabled: false
+    - type: text
+      key: fuelType
+      value: Petrol
+      description: ""
+      disabled: false
+    - type: text
+      key: transmission
+      value: Manual
+      description: ""
+      disabled: false
+    - type: text
+      key: expectedPrice
+      value: "550000"
+      description: ""
+      disabled: false
+    - type: text
+      key: description
+      value: Well maintained
+      description: ""
+      disabled: false
+    - type: text
+      key: registrationCity
+      value: Bhopal
+      description: ""
+      disabled: false
+    - type: text
+      key: registrationState
+      value: Madhya Pradesh
+      description: ""
+      disabled: false
+    - type: text
+      key: registrationNumber
+      value: MP04AB1234
+      description: ""
+      disabled: false
+    - type: text
+      key: noOfOwners
+      value: "1"
+      description: ""
+      disabled: false
+    - type: text
+      key: color
+      value: White
+      description: ""
+      disabled: false
+    - type: text
+      key: negotiable
+      value: "true"
+      description: ""
+      disabled: false
+    - type: text
+      key: rcAvailable
+      value: "true"
+      description: ""
+      disabled: false
+    - type: text
+      key: insuranceType
+      value: Comprehensive
+      description: ""
+      disabled: false
+    - type: text
+      key: insuranceExpiry
+      value: 2027-06-30
+      description: ""
+      disabled: false
+    - type: text
+      key: duplicateKey
+      value: "true"
+      description: ""
+      disabled: false
+    - type: text
+      key: roadTaxPaid
+      value: Paid
+      description: ""
+      disabled: false
+    - type: text
+      key: roadTaxValidity
+      value: 2030-06-30
+      description: ""
+      disabled: false
+    - type: text
+      key: cngLpgFitmentInRC
+      value: "false"
+      description: ""
+      disabled: false
+    - type: file
+      key: images
+      src:
+        - /C:/Users/Asus/Downloads/WhatsApp Image 2026-08-13 at 17.09.18.jpeg
+      description: ""
+      disabled: false
+    - type: file
+      key: documents
+      src:
+        - /C:/Users/Asus/Downloads/WhatsApp Image 2026-08-13 at 17.09.18.jpeg
+      description: ""
+      disabled: false
+    - type: text
+      key: brand
+      value: 69b930b47b3685a0416bc783
+      description: ""
+      disabled: false
+    - type: text
+      key: model
+      value: 69f33e82f9e68643d05cba2a
+      description: ""
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0mru}}"
+order: 1000

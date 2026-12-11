@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:3010/api/v1/user/inquiry/send
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"carId\": \"6ae1c6a708dcd7b05e07b225\",\r
+
+    \  \"buyerMessage\": \"Is car ki inspection kab ho sakti hai?\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0mru}}"
+order: 2000

@@ -1,0 +1,14 @@
+.nb-wrap { position: relative; }
+.nb-bell { position: relative; background: none; border: none; font-size: 22px; cursor: pointer; }
+.nb-badge { position: absolute; top: -6px; right: -8px; background: #e53935; color: #fff; font-size: 11px; min-width: 18px; height: 18px; border-radius: 9px; display: flex; align-items: center; justify-content: center; padding: 0 4px; }
+.nb-dropdown { position: absolute; right: 0; top: 40px; width: 340px; max-width: 90vw; background: #fff; border-radius: 8px; z-index: 1000; box-shadow: 0 4px 20px rgba(0,0,0,.15); }
+.nb-head { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid #eee; }
+.nb-head h4 { margin: 0; color: #222; }
+.nb-head button { background: none; border: none; color: #1976d2; cursor: pointer; font-size: 13px; }
+.nb-list { max-height: 400px; overflow-y: auto; }
+.nb-item { padding: 12px 16px; border-bottom: 1px solid #f2f2f2; cursor: pointer; color: #222; }
+.nb-item:hover { background: #f7f7f7; }
+.nb-item.unread { background: #eef5ff; }
+.nb-item p { margin: 4px 0; font-size: 13px; color: #555; white-space: pre-line; }
+.nb-item small { color: #999; font-size: 11px; }
+.nb-empty { padding: 20px; text-align: center; color: #999; }
